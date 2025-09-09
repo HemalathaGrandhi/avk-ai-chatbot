@@ -1,0 +1,23 @@
+version: '3.8'
+services:
+  python-chatbot:
+    build: ./python-chatbot
+    container_name: python-chatbot
+    ports:
+      - "5000:5000"
+    networks:
+      - avknet
+
+  java-proxy:
+    build: ./java-proxy
+    container_name: java-proxy
+    depends_on:
+      - python-chatbot
+    ports:
+      - "8080:8080"
+    networks:
+      - avknet
+
+networks:
+  avknet:
+    driver: bridge

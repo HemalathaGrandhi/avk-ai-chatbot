@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What services does AVK Tech provide?",
+    "answer": "AVK Tech provides IT consulting, software development, cloud solutions, and AI/ML-based product engineering services."
+  },
+  {
+    "question": "Where is AVK Tech located?",
+    "answer": "AVK Tech is headquartered in Exton, Pennsylvania, and has development centers in Hyderabad, India."
+  },
+  {
+    "question": "How can I apply for a job at AVK Tech?",
+    "answer": "You can apply via the Careers page on our website or send your resume to the HR email listed on avktechinc.com."
+  },
+  {
+    "question": "Does AVK Tech offer internships?",
+    "answer": "Yes — AVK Tech offers internships for engineering students; openings are usually posted on the careers page."
+  },
+  {
+    "question": "What technologies does AVK Tech work with?",
+    "answer": "AVK Tech works with Java, Spring Boot, Python, Django, Angular, React, cloud platforms like AWS/GCP/Azure, and AI/ML frameworks."
+  }
+]
